@@ -7,7 +7,6 @@ Bitta Django backend orqali ishlaydigan 3 ta bog'langan sayt:
 | Vizit sayt | Marketing, kurslar, ariza qoldirish (Lead) |
 | Onlayn ta'lim (LMS) | Video darslar, testlar, uy vazifalari |
 | ERP | Guruhlar, to'lovlar, davomat, xodimlar |
-| API | Barcha frontendlar murojaat qiladigan yagona backend |
 
 ## Arxitektura
 
@@ -15,8 +14,7 @@ Uchala sayt ham **bitta Django loyiha** va **bitta PostgreSQL baza**dan foydalan
 
 
 - **`core`** — `Course` va `Branch` markaziy modellar, uchala app ham shu yerdan
-  import qiladi. `landing`, `lms`, `erp` bir-birini bevosita import qilmaydi —
-  bu circular import muammosini oldini oladi.
+  import qiladi. `landing`, `lms`, `erp` bir-birini bevosita import qilmaydi.
 - **`users`** — hamma joyda bitta `User` modeli ishlatiladi, faqat `role`
   maydoni orqali farqlanadi (student / teacher / manager / admin).
 
